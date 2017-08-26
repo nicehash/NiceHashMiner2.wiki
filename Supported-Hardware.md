@@ -1,6 +1,6 @@
 # NiceHash Miner 2 hardware support:
 
-## CPU:
+## CPU
 Supports CPUs with **AES and SSE42** features/instruction sets. There are no plans to support CPUs without these features/instruction sets.
 
 ## NVIDIA
@@ -13,3 +13,6 @@ In order for NiceHash Miner to detect your GPU NVIDIA drivers **372.54 or newer*
 
 ## Hardware not supported?
 If your hardware isn't supported you may consider trying the community [NiceHashMinerLegacy](https://github.com/nicehash/NiceHashMinerLegacy).
+
+## AMD
+From version 2.0.1.0 on, AMD video cards are not supported anymore. Please, use [NiceHashMinerLegacy](https://github.com/nicehash/NiceHashMinerLegacy) instead.

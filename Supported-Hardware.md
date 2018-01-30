@@ -9,7 +9,7 @@ Supports desktop GPUs with **CUDA Compute capability 5.0 and above** ([check you
 **There are no plans to support GPUs that have CUDA Compute capability below 5.0**.
 
 ### NVIDIA GPU supported but not detected
-In order for NiceHash Miner to detect your GPU NVIDIA drivers **372.54 or newer** need to be installed.
+In order for NiceHash Miner to detect your GPU NVIDIA drivers **387.26 or newer** need to be installed.
 
 ## Hardware not supported?
 If your hardware isn't supported you may consider trying the community [NiceHashMinerLegacy](https://github.com/nicehash/NiceHashMinerLegacy).
